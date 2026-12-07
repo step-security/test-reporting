@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "phoenix-actions/test-reporting",
+    "synced_tag": "v16",
+    "synced_commit": "7317eea6e13c47348dd0bb318669485157c518d6",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "all"
+  }
+}
